@@ -1,0 +1,15 @@
+version,fault,n,detector_flagged_pct,routed,routing_pct,automatic,incorrect_automatic
+unwired,missing_torque,47,100.0,47,100.0,0,0
+unwired,none,696,0.0,21,3.0172413793103448,675,0
+unwired,speed_drift10,48,0.0,0,0.0,48,1
+unwired,temp_inversion,53,100.0,53,100.0,0,0
+unwired,torque_x1.3,60,100.0,12,20.0,48,5
+unwired,torque_x6,46,100.0,46,100.0,0,0
+unwired,wear_offset50,50,0.0,1,2.0,49,4
+wired,missing_torque,47,100.0,47,100.0,0,0
+wired,none,696,0.0,21,3.0172413793103448,675,0
+wired,speed_drift10,48,0.0,0,0.0,48,1
+wired,temp_inversion,53,100.0,53,100.0,0,0
+wired,torque_x1.3,60,100.0,60,100.0,0,0
+wired,torque_x6,46,100.0,46,100.0,0,0
+wired,wear_offset50,50,0.0,1,2.0,49,4

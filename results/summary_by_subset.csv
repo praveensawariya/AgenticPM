@@ -1,0 +1,81 @@
+scenario,subset,policy,engines,failures,mean_lifecycle
+clean,FD001,AgenticPM,100,0,759.6
+clean,FD001,Calibrated cost rule,100,0,759.6
+clean,FD001,Deterministic twin,100,0,759.6
+clean,FD001,Fixed-interval 150,100,7,1385.0
+clean,FD001,Fixed-threshold ML p>=0.5,100,0,679.6
+clean,FD001,No-safeguard control,100,0,759.6
+clean,FD001,RUL policy (<20),100,0,666.6
+clean,FD001,Reactive,100,100,5000.0
+clean,FD001,Tuned age-replacement,100,4,1425.9
+clean,FD001,Uncalibrated tuned-threshold,100,0,665.6
+clean,FD002,AgenticPM,260,0,825.1538461538462
+clean,FD002,Calibrated cost rule,260,0,825.1538461538462
+clean,FD002,Deterministic twin,260,0,825.1538461538462
+clean,FD002,Fixed-interval 150,260,21,1436.6538461538462
+clean,FD002,Fixed-threshold ML p>=0.5,260,0,705.1538461538462
+clean,FD002,No-safeguard control,260,0,825.1538461538462
+clean,FD002,RUL policy (<20),260,0,684.3846153846154
+clean,FD002,Reactive,260,260,5000.0
+clean,FD002,Tuned age-replacement,260,6,1293.0
+clean,FD002,Uncalibrated tuned-threshold,260,0,684.0
+clean,FD003,AgenticPM,100,0,755.0
+clean,FD003,Calibrated cost rule,100,0,755.0
+clean,FD003,Deterministic twin,100,0,755.0
+clean,FD003,Fixed-interval 150,100,2,1562.8
+clean,FD003,Fixed-threshold ML p>=0.5,100,0,683.0
+clean,FD003,No-safeguard control,100,0,755.0
+clean,FD003,RUL policy (<20),100,0,672.0
+clean,FD003,Reactive,100,100,5000.0
+clean,FD003,Tuned age-replacement,100,3,1590.1
+clean,FD003,Uncalibrated tuned-threshold,100,0,668.5
+clean,FD004,AgenticPM,249,0,831.6867469879518
+clean,FD004,Calibrated cost rule,249,0,831.6867469879518
+clean,FD004,Deterministic twin,249,0,830.0803212851406
+clean,FD004,Fixed-interval 150,249,12,1680.2409638554218
+clean,FD004,Fixed-threshold ML p>=0.5,249,0,720.0401606425703
+clean,FD004,No-safeguard control,249,0,831.6867469879518
+clean,FD004,RUL policy (<20),249,2,725.5020080321285
+clean,FD004,Reactive,249,249,5000.0
+clean,FD004,Tuned age-replacement,249,15,1676.9477911646586
+clean,FD004,Uncalibrated tuned-threshold,249,1,713.2530120481928
+fault10_paired,FD001,AgenticPM,100,0,763.1
+fault10_paired,FD001,Calibrated cost rule,100,0,763.1
+fault10_paired,FD001,Deterministic twin,100,0,763.1
+fault10_paired,FD001,Fixed-interval 150,100,7,1385.0
+fault10_paired,FD001,Fixed-threshold ML p>=0.5,100,0,681.1
+fault10_paired,FD001,No-safeguard control,100,0,763.1
+fault10_paired,FD001,RUL policy (<20),100,0,670.6
+fault10_paired,FD001,Reactive,100,100,5000.0
+fault10_paired,FD001,Tuned age-replacement,100,4,1425.9
+fault10_paired,FD001,Uncalibrated tuned-threshold,100,0,664.6
+fault10_paired,FD002,AgenticPM,260,0,827.8461538461538
+fault10_paired,FD002,Calibrated cost rule,260,0,827.8461538461538
+fault10_paired,FD002,Deterministic twin,260,0,827.8461538461538
+fault10_paired,FD002,Fixed-interval 150,260,21,1436.6538461538462
+fault10_paired,FD002,Fixed-threshold ML p>=0.5,260,0,706.6923076923077
+fault10_paired,FD002,No-safeguard control,260,0,827.8461538461538
+fault10_paired,FD002,RUL policy (<20),260,0,684.1923076923077
+fault10_paired,FD002,Reactive,260,260,5000.0
+fault10_paired,FD002,Tuned age-replacement,260,6,1293.0
+fault10_paired,FD002,Uncalibrated tuned-threshold,260,0,683.8076923076923
+fault10_paired,FD003,AgenticPM,100,0,758.5
+fault10_paired,FD003,Calibrated cost rule,100,0,758.5
+fault10_paired,FD003,Deterministic twin,100,0,758.5
+fault10_paired,FD003,Fixed-interval 150,100,2,1562.8
+fault10_paired,FD003,Fixed-threshold ML p>=0.5,100,0,684.0
+fault10_paired,FD003,No-safeguard control,100,0,758.5
+fault10_paired,FD003,RUL policy (<20),100,0,672.5
+fault10_paired,FD003,Reactive,100,100,5000.0
+fault10_paired,FD003,Tuned age-replacement,100,3,1590.1
+fault10_paired,FD003,Uncalibrated tuned-threshold,100,0,670.5
+fault10_paired,FD004,AgenticPM,249,0,832.8915662650602
+fault10_paired,FD004,Calibrated cost rule,249,0,832.8915662650602
+fault10_paired,FD004,Deterministic twin,249,0,831.285140562249
+fault10_paired,FD004,Fixed-interval 150,249,12,1680.2409638554218
+fault10_paired,FD004,Fixed-threshold ML p>=0.5,249,0,719.6385542168674
+fault10_paired,FD004,No-safeguard control,249,0,832.8915662650602
+fault10_paired,FD004,RUL policy (<20),249,3,745.6224899598394
+fault10_paired,FD004,Reactive,249,249,5000.0
+fault10_paired,FD004,Tuned age-replacement,249,15,1676.9477911646586
+fault10_paired,FD004,Uncalibrated tuned-threshold,249,1,712.85140562249

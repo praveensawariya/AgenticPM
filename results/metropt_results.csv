@@ -1,0 +1,11 @@
+detector,section,failure_id,interval_start,interval_end,interval_hours,detected,alert_hours_in_interval,first_alert_in_interval,first_alert_lag_hours,alert_in_preceding_72h,first_alert_preceding_72h,preceding_lead_hours,median_score_in_interval,max_score_in_interval,test_start,test_end,test_hours,test_days,failures_detected,failures_total,total_alert_hours,total_episodes,outside_hours,outside_days,false_episodes,false_episodes_per_day,false_alert_hours,false_alert_hours_per_day,pct_time_under_alert_outside
+PCA reconstruction error (primary),failure,F1,2020-04-18 00:00:00,2020-04-18 23:59:00,23.98,False,0.0,,,False,,,28.25,29.05,,,,,,,,,,,,,,,
+PCA reconstruction error (primary),failure,F2,2020-05-29 23:30:00,2020-05-30 06:00:00,6.5,False,0.0,,,False,,,28.77,29.3,,,,,,,,,,,,,,,
+PCA reconstruction error (primary),failure,F3,2020-06-05 10:00:00,2020-06-07 14:30:00,52.5,True,1.0,2020-06-06 19:00:00,33.0,False,,,28.15,38.51,,,,,,,,,,,,,,,
+PCA reconstruction error (primary),failure,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,4.5,False,0.0,,,False,,,23.7,30.04,,,,,,,,,,,,,,,
+Naive low Reservoirs pressure (baseline),failure,F1,2020-04-18 00:00:00,2020-04-18 23:59:00,23.98,False,0.0,,,True,2020-04-17 10:00:00,14.0,,,,,,,,,,,,,,,,,
+Naive low Reservoirs pressure (baseline),failure,F2,2020-05-29 23:30:00,2020-05-30 06:00:00,6.5,True,2.0,2020-05-30 03:00:00,3.5,True,2020-05-27 00:00:00,71.5,,,,,,,,,,,,,,,,,
+Naive low Reservoirs pressure (baseline),failure,F3,2020-06-05 10:00:00,2020-06-07 14:30:00,52.5,True,50.0,2020-06-05 10:00:00,0.0,True,2020-06-02 19:00:00,63.0,,,,,,,,,,,,,,,,,
+Naive low Reservoirs pressure (baseline),failure,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,4.5,True,3.0,2020-07-15 16:00:00,1.5,True,2020-07-14 02:00:00,36.5,,,,,,,,,,,,,,,,,
+PCA reconstruction error (primary),summary,,,,,,,,,,,,,,2020-04-01 00:00:00,2020-09-01 03:00:00,3109.0,129.54,1.0,4.0,8.0,8.0,3023.0,125.96,7.0,0.056,7.0,0.056,0.23
+Naive low Reservoirs pressure (baseline),summary,,,,,,,,,,,,,,2020-04-01 00:00:00,2020-09-01 03:00:00,3109.0,129.54,3.0,4.0,200.0,39.0,3023.0,125.96,36.0,0.286,145.0,1.151,4.8

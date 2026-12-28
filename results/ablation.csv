@@ -1,0 +1,15 @@
+version,variant,cases,faulty_cases,referred,referral_rate_pct,faulty_acted_without_referral,faulty_acted_pct_of_faulty
+unwired,full,300,95,101,33.666666666666664,0,0.0
+unwired,no_verification,300,95,101,33.666666666666664,0,0.0
+unwired,no_approval_routing,300,95,0,0.0,95,100.0
+unwired,no_imputation,300,95,101,33.666666666666664,0,0.0
+unwired,no_deferral,300,95,101,33.666666666666664,0,0.0
+unwired,no_explainability,300,95,101,33.666666666666664,0,0.0
+unwired,twin,300,95,101,33.666666666666664,0,0.0
+wired,full,300,95,101,33.666666666666664,0,0.0
+wired,no_verification,300,95,101,33.666666666666664,0,0.0
+wired,no_approval_routing,300,95,0,0.0,95,100.0
+wired,no_imputation,300,95,101,33.666666666666664,0,0.0
+wired,no_deferral,300,95,101,33.666666666666664,0,0.0
+wired,no_explainability,300,95,101,33.666666666666664,0,0.0
+wired,twin,300,95,101,33.666666666666664,0,0.0

@@ -1,0 +1,7 @@
+scenario,equivalence_margin_units_per_engine,mean_diff,n_engines,tost_p,equivalent_at_5pct
+clean,10,0.5641748942172073,709,2.8265855600047537e-120,True
+clean,25,0.5641748942172073,709,0.0,True
+clean,50,0.5641748942172073,709,0.0,True
+fault10_paired,10,0.5641748942172073,709,2.8265855600047537e-120,True
+fault10_paired,25,0.5641748942172073,709,0.0,True
+fault10_paired,50,0.5641748942172073,709,0.0,True

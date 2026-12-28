@@ -1,0 +1,3 @@
+version,cases,faulty_cases,clean_cases,detector_sensitivity_faulty_pct,routed_faulty,routing_faulty_pct,automatic_faulty,automatic_faulty_pct,automatic_total,incorrect_automatic,incorrect_automatic_pct_of_automatic,incorrect_pct_of_faulty_automatic,clean_routed,clean_false_routing_pct,referral_workload_pct
+unwired,1000,304,696,67.76315789473685,159,52.30263157894737,145,47.69736842105263,820,10,1.2195121951219512,6.896551724137931,21,3.0172413793103448,18.0
+wired,1000,304,696,67.76315789473685,207,68.0921052631579,97,31.907894736842106,772,5,0.6476683937823834,5.154639175257732,21,3.0172413793103448,22.8
